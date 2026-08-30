@@ -1,0 +1,19 @@
+bin/
+obj/
+publish/
+dist/
+*.user
+*.suo
+.vs/
+
+# Local secrets and generated releases
+.env
+.env.*
+*.p12
+*.pem
+*credentials*.json
+*service-account*.json
+*.exe
+*.msi
+*.zip
+*.log

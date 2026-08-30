@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-visual">
+    <title>Traumsymbole – Offline-Lexikon</title>
+    <link rel="preload" href="cosmic_background_v24.png" as="image">
+    <style>
+        :root{
+          --ink:#302b25;
+          --muted:#655e55;
+          --accent:#7b4318;
+          --gold:#c88a0b;
+          --mark:#ffb74d;
+        }
+        *{box-sizing:border-box}
+        html,body{min-height:100%}
+        html{background:#050b22}
+        body{
+          margin:0;
+          font-family:Segoe UI,Arial,sans-serif;
+          color:var(--ink);
+          background: #050b22 url('cosmic_background_v24.png') top center/cover no-repeat fixed;
+          min-height:100vh;
+        }
+        header{
+          height:400px;
+          position: sticky;
+          top: 0;
+          z-index: 10;
+          background: #050b22 url('cosmic_background_v24.png') top center/cover no-repeat fixed;
+        }
+        body.is-focused header{
+          height: 120px;
+        }
+        main{
+          width:calc(100% - 36px);
+          max-width:860px;
+          margin:60px auto 34px;
+          position:relative;
+          z-index:2;
+        }
+        .card{
+          padding:18px 18px 21px;
+          border-radius:25px;
+          border:2px solid rgba(255,240,205,.95);
+          background:linear-gradient(
+            180deg,
+            rgba(255,249,235,.91),
+            rgba(246,224,185,.84)
+          );
+          -webkit-backdrop-filter:blur(2px);
+          backdrop-filter:blur(2px);
+          box-shadow:
+            0 12px 30px rgba(0,0,0,.25),
+            inset 0 0 0 1px rgba(154,96,30,.30),
+            inset 0 1px 0 rgba(255,255,255,.95);
+        }
+        .searchWrap{
+          display:flex;
+          align-items:center;
+          gap:13px;
+          min-height:68px;
+          padding:0 17px;
+          border:2px solid #87501f;
+          border-radius:18px;
+          background:rgba(255,255,255,.97);
+          box-shadow:0 3px 9px rgba(70,37,8,.14);
+          margin: 30px auto;
+        }
+        .searchIcon{
+          width:25px;
+          height:25px;
+          flex:0 0 25px;
+          border:4px solid #7b4819;
+          border-radius:50%;
+          position:relative;
+        }
+        .searchIcon::after{
+          content:"";
+          position:absolute;
+          width:13px;
+          height:4px;
+          right:-10px;
+          bottom:-5px;
+          border-radius:3px;
+          background:#7b4819;
+          transform:rotate(45deg);
+        }
+        .search{
+          width:100%;
+          min-width:0;
+          padding:14px 0;
+          border:0;
+          outline:0;
+          background:transparent;
+          color:#403b36;
+          font-size:21px;
+        }
+        .search::placeholder{color:#737373;opacity:1}
+
+        .clearBtn{
+          font-size:32px;
+          color:var(--muted);
+          cursor:pointer;
+          padding:0 5px;
+          line-height:1;
+          user-select:none;
+          flex-shrink:0;
+          display:none;
+        }
+        .clearBtn:hover{color:var(--accent)}
+
+        .rule{
+          height:1px;
+          margin:0 5px 16px;
+          background:rgba(160,104,43,.30);
+        }
+        .startmsg{
+          max-width:620px;
+          margin:0 auto;
+          padding:3px 5px 6px;
+        }
+        .startmsg h2{
+          margin:3px 0 16px;
+          color:#5d2b08;
+          text-align:center;
+          font-size:25px;
+          line-height:1.15;
+        }
+        .helpRow{
+          display:grid;
+          grid-template-columns:38px 1fr;
+          gap:13px;
+          align-items:center;
+          margin:11px 0;
+          font-size:16.5px;
+          line-height:1.3;
+        }
+        .helpGlyph{
+          color:var(--gold);
+          text-align:center;
+          font-size:28px;
+          line-height:1;
+        }
+
+        .count{
+          color:#713a10;
+          font-size:14px;
+          font-weight:700;
+          margin:3px 4px 9px;
+        }
+        .list{display:none}
+        .card.mode-list .list{display:block}
+        .item{
+          padding:11px 8px;
+          border-bottom:1px solid rgba(175,127,62,.25);
+          border-radius:8px;
+          cursor:pointer;
+          font-size:16px;
+        }
+        .item:active,.item:hover{
+          background:linear-gradient(90deg,rgba(239,215,169,.72),rgba(250,235,205,.72));
+        }
+        .alias{margin-top:3px;color:var(--muted);font-size:12px}
+
+        .detail{display:none}
+        .card.mode-detail .detail{display:block}
+        .detail h2{
+          margin:2px 0 14px;
+          color:#4b2a14;
+          font-size:27px;
+        }
+        .meta{margin:-6px 0 13px;color:var(--muted);font-size:12px}
+        .entry{
+          margin:0 0 10px;
+          padding:11px 13px;
+          border-left:4px solid var(--accent);
+          border-radius:8px;
+          background:rgba(255,253,247,.92);
+          box-shadow:inset 0 0 0 1px rgba(197,153,91,.24);
+          font-size:15.5px;
+          line-height:1.46;
+        }
+        .leadmarker{
+          padding:1px 4px;
+          border-radius:4px;
+          background:var(--mark);
+          color:#3a210a;
+          font-weight:600;
+        }
+        .xref{color:#0b5cad;text-decoration:underline;cursor:pointer;font-weight:600}
+        .backbtn{
+          margin:0 0 12px;
+          padding:8px 11px;
+          border:1px solid rgba(174,124,57,.50);
+          border-radius:9px;
+          background:rgba(255,248,231,.94);
+          color:#4b2a14;
+          cursor:pointer;
+          font-weight:600;
+        }
+        .empty{
+          padding:20px 5px;
+          color:var(--muted);
+          text-align:center;
+          font-size:15px;
+        }
+        .error{
+          padding:12px;
+          border:1px solid #d99;
+          border-radius:10px;
+          background:#fff0f0;
+          color:#8a0000;
+          white-space:pre-wrap;
+        }
+
+        @media(max-width:500px){
+          header{
+            height:160px;
+            position: sticky;
+            top: 0;
+          }
+          body.is-focused header{
+            height: 60px;
+          }
+          main{
+            width:calc(100% - 35px);
+            margin:40px auto 35px;
+            position:relative;
+            z-index:2;
+          }
+          .card{
+            padding:16px 15px 18px;
+            border-radius:23px;
+          }
+          .searchWrap{
+            min-height:64px;
+            padding:0 15px;
+            gap:12px;
+            border-radius:17px;
+          }
+          .search{
+            padding:13px 0;
+            font-size:19px;
+          }
+          .searchIcon{
+            width:23px;
+            height:23px;
+            flex-basis:23px;
+            border-width:3px;
+          }
+        }
+
+        @media(min-width:701px){
+          header,body.is-focused header{
+            height:120px;
+          }
+          main{
+            margin:60px auto 40px;
+          }
+        }    </style>
+</head>
+<body>
+<header aria-label="TRAUMSYMBOLE Banner"></header>
+<main>
+    <section class="card mode-start" id="card">
+        <div class="searchWrap">
+            <span class="searchIcon" aria-hidden="true"></span>
+            <input id="q" class="search" placeholder="Traumsymbol suchen …" autocomplete="off" inputmode="search" spellcheck="false" autofocus>
+            <span id="clear" class="clearBtn" aria-label="Suche löschen">&times;</span>
+        </div>
+        <div class="rule"></div>
+        <div class="startmsg" id="startmsg">
+            <h2>Traumsymbol suchen</h2>
+            <div class="helpRow"><span class="helpGlyph">⌕</span><span>Gib einen Begriff ein.</span></div>
+            <div class="helpRow"><span class="helpGlyph">☷</span><span>Die Treffer erscheinen automatisch.</span></div>
+        </div>
+        <div class="count" id="count"></div>
+        <div class="list" id="list"></div>
+        <div class="detail" id="detail"></div>
+    </section>
+</main>
+<script>(function(){'use strict';
+  var DATA=[];
+  var q=document.getElementById('q');
+  var list=document.getElementById('list');
+  var count=document.getElementById('count');
+  var detail=document.getElementById('detail');
+  var card=document.getElementById('card');
+  var startmsg=document.getElementById('startmsg');
+  var clearBtn=document.getElementById('clear');
+  var current=null;
+  var historyStack=[];
+  var lastResults=[];
+
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m];});}
+  function attr(s){return esc(s).replace(/`/g,'&#96;');}
+  function normalize(s){
+    s=String(s||'').toLowerCase();
+    s=s.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
+    s=s.normalize?s.normalize('NFD').replace(/[\u0300-\u036f]/g,''):s;
+    return s.replace(/[^a-z0-9]+/g,'').trim();
+  }
+  function normalizeLoose(s){return normalize(s).replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u');}
+  function setMode(mode){card.className='card mode-'+mode;}
+  function showError(err){setMode('detail');detail.innerHTML='<div class="error">Daten konnten nicht geladen werden:<br>'+esc(String(err))+'</div>';count.textContent='Fehler beim Laden';}
+
+  var exactMap={},normMap={};
+
+  function loadData(){
+    count.textContent='Lexikondaten werden geladen …';
+    fetch('data/traumsymbole.json',{cache:'no-store'})
+      .then(function(response){
+        if(!response.ok)throw new Error('HTTP '+response.status);
+        return response.json();
+      })
+      .then(function(data){
+        if(!Array.isArray(data))throw new Error('Ungültiges Datenformat');
+        DATA=data;
+        exactMap={};
+        normMap={};
+        DATA.forEach(function(e){if(!exactMap[e.symbol]||exactMap[e.symbol].alias_von){exactMap[e.symbol]=e;}});
+        DATA.forEach(function(e){var n=normalize(e.symbol);if(!normMap[n]||normMap[n].alias_von){normMap[n]=e;}});
+        render();
+      })
+      .catch(showError);
+  }
+
+  function findSymbol(name){
+    if(!name)return null;
+    name=String(name).replace(/[\s.。,:;]+$/,'').trim();
+    return exactMap[name]||normMap[normalize(name)]||null;
+  }
+  function symbolLink(label,extraClass){
+    var target=findSymbol(label);
+    if(!target)return esc(label);
+    return '<span class="xref '+(extraClass||'')+'" data-target="'+attr(target.symbol)+'">'+esc(label)+'</span>';
+  }
+  function linkifySee(text){
+    return text.replace(/(siehe(?:\s+auch|\s+unter)?\s+)([A-ZÄÖÜ][A-Za-zÄÖÜäöüß0-9\-\/() ]{1,45})(?=\.|,|;|\)|$)/g,function(all,prefix,name){
+      var cleaned=name.trim();
+      return findSymbol(cleaned)?prefix+symbolLink(cleaned):all;
+    });
+  }
+  function formatLine(t){
+    var safe=esc(t),i=safe.indexOf(':');
+    if(i>0)safe='<span class="leadmarker">'+safe.slice(0,i+1)+'</span>'+safe.slice(i+1);
+    return linkifySee(safe);
+  }
+  function matchScore(e,nterm,lterm){
+    var sym=normalize(e.symbol),loose=normalizeLoose(e.symbol);
+    if(sym===nterm||loose===lterm)return 0;
+    if(sym.indexOf(nterm)===0||loose.indexOf(lterm)===0)return 1;
+    if(sym.indexOf(nterm)>=0||loose.indexOf(lterm)>=0)return 2;
+    return 999;
+  }
+  function renderDetail(e,push){
+    if(!e)return;
+    if(push!==false&&current&&current.symbol!==e.symbol)historyStack.push(current.symbol);
+    current=e;
+    var alias=e.alias_von?'<div class="meta">Suchbegriff aus: '+symbolLink(e.alias_von,'aliaslink')+'</div>':'';
+    detail.innerHTML='<button class="backbtn" id="backbtn">← Zurück zur Trefferliste</button><h2>'+esc(e.symbol)+'</h2>'+alias+(e.beschreibung||[]).map(function(x){return '<div class="entry">'+formatLine(x)+'</div>';}).join('');
+    setMode('detail');
+    window.scrollTo({top:document.querySelector('main').offsetTop-8,behavior:'smooth'});
+    document.getElementById('backbtn').onclick=function(){setMode('list');};
+  }
+
+  clearBtn.onmousedown=function(e){
+    e.preventDefault(); // Verhindert, dass das Suchfeld den Fokus verliert
+    q.value='';
+    render();
+  };
+
+  function render(){
+    var term=q.value.trim();
+    clearBtn.style.display=q.value?'block':'none';
+    if(!term){
+      count.textContent='';
+      list.innerHTML='';
+      detail.innerHTML='';
+      current=null;
+      historyStack=[];
+      setMode('start');
+      window.scrollTo(0,0);
+      return;
+    }
+
+    var nterm=normalize(term),lterm=normalizeLoose(term);
+    lastResults=DATA.map(function(e){return {e:e,score:matchScore(e,nterm,lterm)};})
+      .filter(function(x){return x.score<999;})
+      .sort(function(a,b){if(a.score!==b.score)return a.score-b.score;return a.e.symbol.localeCompare(b.e.symbol,'de');})
+      .map(function(x){return x.e;})
+      .slice(0,200);
+
+    count.textContent='Gefunden: '+lastResults.length;
+    if(!lastResults.length){list.innerHTML='<div class="empty">Kein passendes Traumsymbol gefunden.</div>';}
+    else{
+      list.innerHTML=lastResults.map(function(e,i){return '<div class="item" data-i="'+i+'"><b>'+esc(e.symbol)+'</b>'+(e.alias_von?'<div class="alias">siehe auch: '+esc(e.alias_von)+'</div>':'')+'</div>';}).join('');
+      Array.prototype.forEach.call(list.querySelectorAll('.item'),function(el){el.onclick=function(){renderDetail(lastResults[Number(el.getAttribute('data-i'))],true);};});
+    }
+    setMode('list');
+    if(lastResults.length===1)renderDetail(lastResults[0],true);
+  }
+
+  detail.addEventListener('click',function(ev){
+    var el=ev.target;
+    while(el&&el!==detail&&!(el.classList&&el.classList.contains('xref')))el=el.parentNode;
+    if(el&&el.classList&&el.classList.contains('xref')){
+      var target=findSymbol(el.getAttribute('data-target')||el.textContent);
+      if(target)renderDetail(target,true);
+    }
+  });
+
+  q.addEventListener('input',render);
+  q.addEventListener('focus',function(){document.body.classList.add('is-focused');});
+  q.addEventListener('blur',function(){document.body.classList.remove('is-focused');});
+  render();
+  loadData();
+})();</script></body></html>

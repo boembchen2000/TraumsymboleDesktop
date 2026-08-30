@@ -1,0 +1,939 @@
+{
+  "version": "2026-08-11-a-z-scanpruefung",
+  "hinweis": "Dauerhafte Korrekturen aus dem manuellen Vergleich der Desktop-Datenbank mit scan A.pdf bis scan Z.pdf. Die Datei ist die wiederverwendbare Referenz für spätere Fassungen.",
+  "renames": {
+    "Granate N.": "Granate",
+    "Grind (": "Grind",
+    "Kampfen": "Kämpfen",
+    "Masehen": "Maschen",
+    "Radiesehen": "Radieschen",
+    "Rausehen": "Rauschen",
+    "Tasehen-": "Taschen-",
+    "Telefon-": "Telefon",
+    "Zweigggg": "Zweig",
+    "Zweigggkampf": "Zweikampf",
+    "Zwergggg": "Zwerg"
+  },
+  "remove": [
+    "Ansichten an",
+    "Beschäftigung",
+    "Enttäuschungen",
+    "Freunde",
+    "Freundes- oder Bekanntenkreis",
+    "Freundin an",
+    "Freundschaftserklärung an",
+    "Geld und Glück",
+    "Glauben",
+    "Hang zur Disziplinlosigkeit",
+    "Ideen",
+    "Im Männertraum",
+    "Kameradschaft oder Partnerschaft",
+    "Konflikten",
+    "Lande",
+    "Leben",
+    "Lebenselixier",
+    "Lebensgeschichte",
+    "Menge",
+    "Menschen",
+    "Minderwertigkeitsgefühls",
+    "Nachricht an",
+    "Neuigkeiten",
+    "Reise oder Pläne",
+    "Schritt",
+    "Umwelt",
+    "Verpflichtung",
+    "Wohlstandes",
+    "Zone (Zeit) im Leben",
+    "Zukunft an"
+  ],
+  "entries": [
+    {
+      "symbol": "Abgrund",
+      "beschreibung": [
+        "sehen: das Unterbewußtsein sieht eine Gefahr, die für den gegeben ist, der gesehen wird; Aura des Unglücks.",
+        "selbst hart an seinem Rande stehen: Befürchtungen, Annäherung an eine gefährliche Zone (Zeit) im Leben.",
+        "langsam in denselben hineingleiten: mit Trübsal und Kümmernissen ist zu rechnen.",
+        "in ihn hineinstürzen: eine unverhoffte frohe Botschaft wird eintreffen.",
+        "andere in ihm sehen: die Lage eines anderen ist voraussichtlich katastrophal."
+      ]
+    },
+    {
+      "symbol": "Abtrocknen",
+      "beschreibung": ["Freude und Wohlergehen."]
+    },
+    {
+      "symbol": "Affe",
+      "beschreibung": [
+        "Entwicklung zum reifen Vollmenschen stößt auf Schwierigkeiten.",
+        "ihn sehen: man wird von Schmeichlern umgeben; man schenkt ihnen unverdienten Glauben.",
+        "ihn klettern sehen: gute Aussichten in Liebesdingen."
+      ]
+    },
+    {
+      "symbol": "Akademie",
+      "beschreibung": [
+        "sehen: geistige Fortschritte.",
+        "besuchen: Glück für die Zukunft.",
+        "in eine gewählt werden: große Ehre, aber zugleich auch eintöniges, abgeschlossenes Leben."
+      ]
+    },
+    {
+      "symbol": "Armenhaus",
+      "beschreibung": [
+        "von außen sehen: Reichtum und Glück bei zäher Arbeit.",
+        "sich selbst als Inhaber eines solchen sehen: große Ideen bringen reichen Erfolg."
+      ]
+    },
+    {
+      "symbol": "Ausschlag",
+      "beschreibung": [
+        "Schädigungen der Gesundheit und des Körpers fordern als gerechten Ausgleich Geld und Glück.",
+        "selbst haben: Geschäfte können gemacht oder Dispositionen getroffen werden, die reichen Gewinn bringen.",
+        "an anderen Menschen sehen: die allgemeinen Verhältnisse bessern sich."
+      ]
+    },
+    {
+      "symbol": "Bahre",
+      "beschreibung": [
+        "Zeichen, daß etwas Neues herangetragen wird; selbst der Tod eines Menschen bringt andererseits das Erbe.",
+        "sehen: Todesfälle und Erbschaft.",
+        "auf einer liegen: Gutes haben."
+      ]
+    },
+    {
+      "symbol": "Brett",
+      "beschreibung": [
+        "kaufen: bringt die Vereinigung mit einem anderen Menschen.",
+        "schneiden: bringt eine Plage.",
+        "Bretter zusammenschlagen: Vergrößerung des Geschäftes oder des häuslichen Wohlstandes.",
+        "auf ihnen über ein Wasser gehen: aus einer drohenden Gefahr wird man sicher und ohne Schaden herauskommen."
+      ]
+    },
+    {
+      "symbol": "Einsiedler",
+      "beschreibung": [
+        "sehen: man wird es mit Heuchlern zu tun bekommen.",
+        "sein: man wird in einen Verein eintreten.",
+        "einem mit zerrissener oder abgerissener Kleidung begegnen: kündet eine schlechte Nachricht an.",
+        "einer mit zerrissener oder abgerissener Kleidung sein: man wird eine fruchtlose Arbeit unternehmen.",
+        "als solcher in seine eigene Wohnung kommen und nicht erkannt werden: bedeutet eine längere Trennung von der Familie."
+      ]
+    },
+    {
+      "symbol": "Eisen",
+      "beschreibung": [
+        "Stärke; Widerstandswillen; unter Umständen auch Widerstand gegen eigene Pläne.",
+        "schmieden: bedeutet Zank und Streit.",
+        "glühendes sehen: heiße Liebe.",
+        "altes, verrostetes sehen: man wird sich von einem Freund oder einer Freundin trennen.",
+        "mit einem Stück geschlagen werden: bringt schweren Kummer.",
+        "schmelzen: bedeutet Liebe.",
+        "Eisenblech: fester Charakter.",
+        "Eisengitter: es wird Hindernisse geben.",
+        "Eisenkette: trübe Zukunft.",
+        "Eisenring: man wird eine goldene Hochzeit erleben oder daran teilnehmen."
+      ]
+    },
+    {
+      "symbol": "Filmatelier",
+      "beschreibung": [
+        "sich in einem aufhalten: kündet unruhige Tage an.",
+        "in einem arbeiten: berufliche Veränderung."
+      ]
+    },
+    {
+      "symbol": "Gaukler",
+      "beschreibung": [
+        "man hat Angst, sich wegzuwerfen, gehe aber ruhig weiter und überlege jeden Schritt.",
+        "sehen: man wird mit Menschen zu tun haben, die einen ausnutzen wollen."
+      ]
+    },
+    {
+      "symbol": "Getreide",
+      "beschreibung": [
+        "sehen: bedeutet Überfluß, wenn große Menge, Armut und Mangel bei kleiner Menge.",
+        "mähen oder einbringen: die Sorgen nehmen ein Ende.",
+        "kaufen: Sorgen ziehen auf."
+      ]
+    },
+    {
+      "symbol": "Grab",
+      "beschreibung": [
+        "Symbol für Lebenskonflikte, die noch nicht gelöst sind; Tasten nach Auswegen; Unsicherheit, Ratlosigkeit.",
+        "schaufeln sehen: kündet eine Todesnachricht von einem nahestehenden Menschen an.",
+        "selbst in eines steigen: man wird verleumdet werden.",
+        "eines zusammenstürzen sehen: Mißgeschick und Krankheit in der Familie.",
+        "an das der Mutter Blumen legen: man möchte Trost finden.",
+        "auf einem seinen Namen geschrieben sehen: man sollte auf seine Gesundheit achten.",
+        "sehen: bedeutet Verschwiegenheit.",
+        "selbst in einem liegen: Todesfall eines Bekannten.",
+        "Grabhügel sehen: man wird an etwas erinnert werden, das man schon lange vergessen hat, oder man wird etwas wiederbekommen, das man verloren hatte oder einem genommen worden war.",
+        "Grabmal sehen: ein alter Freund, der großes Ansehen genießt und lange abwesend war, wird zurückkehren.",
+        "Grabschrift sehen: man wird einen Freund verlieren.",
+        "Grabstein sehen: bringt Ehesegen und Wohlstand.",
+        "Grabstein umfallen sehen: man wird einen Verkehrsunfall erleiden.",
+        "selbst einen anlegen: man wird durch eigene Schuld Schaden erleiden.",
+        "einen mit einer kleinen Brücke sehen: bedeutet Betrug.",
+        "über einen springen: man wird sein Ziel erreichen.",
+        "in einen hineinfallen: man wird viele Hemmnisse haben."
+      ]
+    },
+    {
+      "symbol": "Gugelhupf",
+      "beschreibung": ["bedeutet eine Kindstaufe."]
+    },
+    {
+      "symbol": "Hand",
+      "beschreibung": [
+        "Kraft- und Geschicklichkeitssymbol; linke Hand weiblich, rechte Hand männlich.",
+        "besehen: bringt Kummer und Leid.",
+        "verbrennen: man hat Neider.",
+        "eines anderen drücken: man wird eine treue Freundschaft schließen.",
+        "ohne Finger sehen: großer Verlust und starke feindliche Einflüsse.",
+        "kleine: Untreue von Freunden oder Dienstboten.",
+        "behaarte: bringt Unglück.",
+        "viele Hände sehen: verspricht Ehre und Vermögen.",
+        "Händewaschen: bringt Ansehen.",
+        "eine verwundete sehen: man wird einen Nachteil haben.",
+        "eine geschwollene haben: bringt Unverträglichkeiten.",
+        "die Hände vor die Augen halten: man wird jemandem etwas nachsehen müssen.",
+        "beschmutzte haben: Vertraulichkeiten mit einem schlechten Menschen.",
+        "eine abgeschnittene oder verdorrte sehen oder haben: Treulosigkeit der besten Freunde.",
+        "eine schöne und kräftige haben: man wird ein gutes Geschäft abschließen.",
+        "die rechte verlieren: Tod des Vaters.",
+        "die linke verlieren: Tod der Mutter.",
+        "küssen: man wird schöntun."
+      ]
+    },
+    {
+      "symbol": "Hypothek",
+      "beschreibung": [
+        "aufnehmen: bedeutet unsicheren Verdienst.",
+        "Geld auf eine geben: ein Mißverständnis wird sich aufklären."
+      ]
+    },
+    {
+      "symbol": "Kamin",
+      "beschreibung": [
+        "es fehlt noch viel vom Glück im Haus; Vorsicht vor Feuer.",
+        "mit Feuer sehen: deutet auf Sorglosigkeit hin.",
+        "ohne Feuer sehen: bringt Sorgen.",
+        "einen rauchen sehen: deutet auf Sorgen im Haushalt hin.",
+        "an einem sitzen und ein Buch lesen: man hat Sehnsucht nach einem in der Ferne weilenden Menschen."
+      ]
+    },
+    {
+      "symbol": "Kammer",
+      "beschreibung": [
+        "sehen: bedeutet Freude und Vergnügen.",
+        "Kammerdiener sehen: man wird einen Freund wiedersehen.",
+        "Kammerjungfer sehen: kündet ein Hindernis an.",
+        "selbst eine Kammerjungfer sein: ein anderer Mensch wird für die Zukunft sorgen."
+      ]
+    },
+    {
+      "symbol": "Kämpfen",
+      "beschreibung": [
+        "Warntraum, der eine beginnende Erkrankung anzeigt; man sollte seine Widerstandskraft stärken.",
+        "auf einem Schlachtfeld: man wird sich aus einer allgemeinen Katastrophe retten.",
+        "mit einem Neger: bringt unnötigen Ärger.",
+        "mit wilden Tieren: man wird aus einer großen Gefahr befreit werden."
+      ]
+    },
+    {
+      "symbol": "König/Königin",
+      "beschreibung": [
+        "Ausrichtung der eigenen Person auf eine Führungsrolle, oder auch Korrektur eines Minderwertigkeitsgefühls.",
+        "sehen: man wird gute Geschäfte machen und reich werden.",
+        "selbst sein: man hält zuviel von seinen Fähigkeiten.",
+        "in seinem Schloß wohnen: bringt eine allgemeine Verbesserung der Lage.",
+        "Könige miteinander streiten sehen: es werden große politische Veränderungen kommen.",
+        "Ermordung eines solchen sehen: läßt plötzliche ungünstige Veränderung der materiellen Verhältnisse erwarten.",
+        "dem Begräbnis eines solchen beiwohnen: deutet auf eine Erbschaft hin.",
+        "Krönung sehen: bringt Glück.",
+        "selbst gekrönt werden: man wird ein großes Ziel in kurzer Zeit erreichen."
+      ]
+    },
+    {
+      "symbol": "Landkarte",
+      "beschreibung": [
+        "sehen oder studieren: deutet auf eine Reise oder auf außerordentliche Pläne hin.",
+        "mit deutlich erkennbaren Einzelheiten: verheißt die erfolgreiche Durchführung einer Reise oder Pläne.",
+        "mit undeutlichen Einzelheiten: Reise oder Pläne werden auf Hindernisse und Schwierigkeiten stoßen."
+      ]
+    },
+    {
+      "symbol": "Leuchtturm",
+      "beschreibung": ["sehen: man wird in eine unliebsame Lage kommen."]
+    },
+    {
+      "symbol": "Licht",
+      "beschreibung": [
+        "Ursymbol; zu beachten in Verbindung mit anderen Zeichen; bei Schwerkranken negativ zu bewerten.",
+        "sehen: bedeutet Freude.",
+        "aus weiter Ferne sehen: kommende Freude.",
+        "Lichtspiele: man ist begünstigt."
+      ]
+    },
+    {
+      "symbol": "Mandeln",
+      "beschreibung": [
+        "süße essen: verheißt Anerkennung durch andere oder Gewinn dank seiner Freunde.",
+        "bittere essen: man stößt auf Mißbilligung anderer oder auf eine Enttäuschung im Freundes- oder Bekanntenkreis."
+      ]
+    },
+    {
+      "symbol": "Maulbeerbaum",
+      "beschreibung": ["sehen: verheißt Glück, Ansehen und Wohlergehen."]
+    },
+    {
+      "symbol": "Meuchelmörder",
+      "beschreibung": ["sehen: man wird lange leben."]
+    },
+    {
+      "symbol": "Mieder",
+      "beschreibung": [
+        "tragen: deutet auf eine vergebliche Anstrengung hin.",
+        "ablegen: bedeutet Befreiung von einem Leiden."
+      ]
+    },
+    {
+      "symbol": "Notizbuch",
+      "beschreibung": [
+        "sehen: deutet auf Unordentlichkeit hin.",
+        "in einem schreiben: jemand wird einer Verpflichtung einem selbst gegenüber nachkommen, an die man nicht mehr gedacht hat.",
+        "in einem blättern: man wird an etwas Unangenehmes erinnert werden.",
+        "verlieren oder nicht finden können, oder eine gesuchte Notiz nicht im Notizbuch finden: zeigt einen Verlust durch eigene Vergeßlichkeit an."
+      ]
+    },
+    {
+      "symbol": "Park",
+      "beschreibung": [
+        "ein Wunschtraum, wobei man sich nach Ruhe und Ausspannung sehnt; auch nervöse Überreizung.",
+        "einen sehen: verheißt wohlhabende Freunde.",
+        "in einem spazierengehen: man wird geselligen Verkehr finden oder ein schönes Fest mitmachen."
+      ]
+    },
+    {
+      "symbol": "Pfand",
+      "beschreibung": [
+        "man weiß sich in seiner großen Sorge nicht zu helfen und muß versuchen zu retten, was zu retten ist.",
+        "eines weggeben: Warnung vor einer unüberlegten und nachteiligen Bindung oder Verpflichtung.",
+        "entgegennehmen: auf eine Freundschaft oder Bekanntschaft kann man sich verlassen.",
+        "an einem Pfänderspiel teilnehmen: man soll nicht um Mittel und Wege verlegen sein, um sein Ziel in der Liebe zu erreichen."
+      ]
+    },
+    {
+      "symbol": "Pflanze",
+      "beschreibung": [
+        "sehen: bedeutet eine vorteilhafte Heirat.",
+        "eine junge pflegen und begießen: deutet auf eine große Familie hin."
+      ]
+    },
+    {
+      "symbol": "Pflug",
+      "beschreibung": [
+        "einen stehen sehen: mahnt zu fleißiger Arbeit.",
+        "einen zerbrochenen sehen: böse Vorbedeutung für ein beabsichtigtes Beginnen."
+      ]
+    },
+    {
+      "symbol": "Pokal",
+      "beschreibung": [
+        "einen silbernen oder goldenen geschenkt erhalten: deutet auf ein Ehrenamt oder eine Erbschaft hin.",
+        "aus einem silbernen oder goldenen trinken: bringt Genesung.",
+        "einen zum Trunk gereichten ablehnen: bedeutet einen schweren Zusammenbruch im Leben.",
+        "einen zerbrechen: deutet auf Krankheit hin."
+      ]
+    },
+    {
+      "symbol": "Promenade",
+      "beschreibung": [
+        "eine vor sich sehen: verheißt schöne Mußestunden.",
+        "auf einer spazierengehen: kündet das Wiedersehen mit einem Freund oder einer Freundin an.",
+        "einem Bekannten auf ihr begegnen: eine Verabredung wird von der Gegenseite nicht eingehalten werden."
+      ]
+    },
+    {
+      "symbol": "Rad",
+      "beschreibung": [
+        "Kreissymbol für die Zeitlosigkeit; auch Zeichen für die Abrundung von Leben und Ideen.",
+        "sehen: es steht eine Veränderung im Leben bevor; je schneller die Drehung, um so größer die Veränderung; bei stillstehendem Rad wird die Veränderung unbedeutend oder nachteilig sein."
+      ]
+    },
+    {
+      "symbol": "Ritter",
+      "beschreibung": ["in Rüstung sehen: kündet ein galantes, aber nicht ungefährliches Abenteuer an."]
+    },
+    {
+      "symbol": "Salbe",
+      "beschreibung": [
+        "Angsttraum vor einer Erkrankung, wobei man auf außerirdische Hilfe hofft.",
+        "sehen: verspricht Heilung von einem körperlichen oder seelischen Leiden.",
+        "zubereiten oder kaufen: man muß Geduld bei einem Leiden aufwenden.",
+        "bei sich selbst anwenden: Mahnung, anderen in ihrem Leiden zu helfen oder ihnen das Herz nicht unnötig schwerzumachen.",
+        "andere damit einreiben: man wird Trost oder Hilfe durch andere erfahren."
+      ]
+    },
+    {
+      "symbol": "Saxophon",
+      "beschreibung": [
+        "sehen: warnt vor belanglosen Klatschereien.",
+        "spielen hören: beim Treffen oder Besuch von Bekannten erfährt man deren ganze Lebensgeschichte.",
+        "selbst spielen: man sollte andere nicht mit seinen oder anderer belanglosen Dingen langweilen."
+      ]
+    },
+    {
+      "symbol": "Schanzen",
+      "beschreibung": ["graben: man wird ein Abenteuer erleben."]
+    },
+    {
+      "symbol": "Scheinwerfer",
+      "beschreibung": [
+        "als Strahl am Himmel sehen: kündet ein wichtiges Ereignis an.",
+        "eines Kraftwagens sehen: man kann in einer Sache eine böse Überraschung erleben.",
+        "in den Lichtkegel eines solchen hineingeraten: mehr als einem lieb ist, wird man durchschaut werden."
+      ]
+    },
+    {
+      "symbol": "Schlosser",
+      "beschreibung": ["sehen: bedeutet unerwartete Hilfe."]
+    },
+    {
+      "symbol": "Segelboot/Segelschiff",
+      "beschreibung": [
+        "mit gesetzten Segeln fahren sehen: deutet auf eine günstige Zeit zur Verwirklichung von großen Plänen hin.",
+        "auf einem fahren: große Pläne wird man durch eine außerordentliche Gelegenheit oder andere günstige Umstände bald durchführen können.",
+        "bei Windstille mit schlaffen Segeln dahintreiben sehen: deutet auf eine ungünstige Zeit zur Verwirklichung großer Pläne hin.",
+        "bei Windstille darauf fahren: ein hochfliegender Plan wird sich nicht verwirklichen lassen.",
+        "vor Anker sehen: kündet die Entstehung hochfliegender Pläne für die nächste Zukunft an.",
+        "im Sturm sehen: bei der Durchführung hochfliegender Pläne wird man durch mißliche äußere Umstände stark behindert werden.",
+        "im Sturm auf einem sein: hochfliegende Pläne lassen sich nur unter großen Opfern verwirklichen.",
+        "kentern sehen: ein hochfliegender Plan wird sich bald als undurchführbar erweisen.",
+        "auf einem kenternden sein: für die Verwirklichung eines hochfliegenden Planes wird man große Opfer umsonst bringen."
+      ]
+    },
+    {
+      "symbol": "Tabak",
+      "beschreibung": [
+        "die Männlichkeit ist stark herausgestrichen; Zigarren und Pfeifen sind rein sexuelle Symbole.",
+        "Pflanzen, Blätter oder Tabak roh sehen: kündet eine bevorstehende Wandlung der Ansichten an.",
+        "in der Pfeife rauchen: man wird unnütze Pläne machen."
+      ]
+    },
+    {
+      "symbol": "Tribüne",
+      "beschreibung": [
+        "sehen: man wird demnächst im Vordergrund eines Ereignisses stehen, über das viel gesprochen wird.",
+        "sich während einer Veranstaltung auf einer befinden: man wird eine unfreundliche Zurücksetzung erfahren."
+      ]
+    },
+    {
+      "symbol": "Vagabund",
+      "beschreibung": [
+        "man entfernt sich ziellos von dem normalen Moralzwang; Gefahr infolge von Konflikten.",
+        "einer sein oder mit einem verkehren: man wird in schlechte Gesellschaft geraten."
+      ]
+    },
+    {
+      "symbol": "Verlieben",
+      "beschreibung": [
+        "sich verlieben oder verliebt sein: bringt eine bittere Enttäuschung.",
+        "jemand verliebt sich in einen selbst: man wird durch andere Vorteile haben."
+      ]
+    },
+    {
+      "symbol": "Wagen",
+      "beschreibung": [
+        "ähnlich wie Auto aufzufassen: man kommt vorwärts, muß aber die Gesellschaft vornehmer Menschen suchen.",
+        "einen eleganten sehen: bringt Bekanntschaft oder Verkehr mit einem vornehmen Menschen.",
+        "mit einem umkippen oder Bruch machen: bedeutet einen empfindlichen Fehlschlag.",
+        "zur Beförderung von Gütern oder Lasten: bedeutet, wenn er leer ist, daß eine Mühe oder Arbeit umsonst sein wird, wenn er beladen ist, daß eine Arbeit Gewinn verspricht.",
+        "einen beladenen umkippen und die Ladung herausfallen sehen: bringt Geldverlust.",
+        "zum Möbeltransport: kündet eine Veränderung in den Verhältnissen an.",
+        "von dem sich ein Rad löst: man wird sich über den Eigensinn eines Menschen sehr ärgern müssen.",
+        "in einem mit Eseln bespannten fahren: man läßt sich zu sehr von leichtsinnigen Menschen beeinflussen.",
+        "von Pferden gezogen: bedeutet Glück.",
+        "von Menschen gezogen: man wird Macht erlangen."
+      ]
+    },
+    {
+      "symbol": "Webstuhl",
+      "beschreibung": ["sehen: eine persönliche Verbindung sollte man pflegen und festhalten, da man sie zu vernachlässigen droht."]
+    },
+    {
+      "symbol": "Wecker",
+      "beschreibung": ["hören: kündet eine unangenehme Überraschung an."]
+    },
+    {
+      "symbol": "Wichse (Schuhcreme)",
+      "beschreibung": ["sehen oder benutzen: verheißt neue Kleidung."]
+    },
+    {
+      "symbol": "Wildbret",
+      "beschreibung": ["es ist ein guter Vermögensstand zu verzeichnen."]
+    },
+    {
+      "symbol": "Wohnung",
+      "beschreibung": [
+        "wie Zimmer oder Haus zu verstehen: die Wohnung ist man selbst.",
+        "in seiner eigenen sein oder sie sehen: man wird sich bei einem anderen wie zu Hause fühlen.",
+        "eine fremde sehen oder darin sein: daheim kommen ungemütliche Tage auf einen zu.",
+        "eine mieten: verspricht eine Besserung der Lage."
+      ]
+    },
+    {
+      "symbol": "Wolle",
+      "beschreibung": [
+        "sehen oder damit hantieren: bringt materiellen Gewinn.",
+        "scheren: verheißt Wohlstand bei fleißiger Arbeit und Sparsamkeit."
+      ]
+    },
+    {
+      "symbol": "Wut",
+      "beschreibung": [
+        "in solche geraten: bringt die Beilegung einer Differenz.",
+        "jemanden in solche bringen: die Beilegung einer Differenz wird einen nicht befriedigen."
+      ]
+    },
+    {
+      "symbol": "Zähigkeit",
+      "beschreibung": ["man wird Ausdauer bei der Arbeit haben."]
+    },
+    {
+      "symbol": "Zank",
+      "beschreibung": ["mit jemandem haben: man wird sich mit jemandem, den man bisher nicht leiden konnte, gut vertragen."]
+    },
+    {
+      "symbol": "Zärtlichkeiten",
+      "beschreibung": ["Auslösungstraum; manchmal auch Warnung."]
+    },
+    {
+      "symbol": "Zauberer",
+      "beschreibung": [
+        "Überschätzung der eigenen Person; Erwartung einer Wunderlösung aus einer Zwangslage oder Unsicherheit.",
+        "einen sehen: man wird eine einfache Lösung auf eine sehr schwierige Frage finden.",
+        "selbst einer sein: es wird nicht möglich sein, etwas «hintenherum» zu erreichen."
+      ]
+    },
+    {
+      "symbol": "Zelt",
+      "beschreibung": [
+        "sehen: man will in die Welt hinaus.",
+        "in einem wohnen oder schlafen: man wird sich von einem unnötigen Ballast oder Vorurteil befreien und dadurch die Schönheit der Welt erkennen; andererseits kündet es dem Spießbürger eine unsichere Häuslichkeit an."
+      ]
+    },
+    {
+      "symbol": "Zettel",
+      "beschreibung": [
+        "man verzettelt sich mit Kleinigkeiten und macht sich das Leben zu schwer.",
+        "sehen: eine Kleinigkeit wird einmal viel Kopfzerbrechen bereiten."
+      ]
+    },
+    {
+      "symbol": "Ziegenmilch",
+      "beschreibung": ["melken, sehen oder trinken: obwohl jemand dauernd bei einem etwas auszusetzen hat, kommt man mit diesem Menschen gut aus und wird auch noch Vorteile durch ihn haben."]
+    },
+    {
+      "symbol": "Zugbrücke",
+      "beschreibung": ["sehen: man wird in einer Sache völlig auf das Wohlwollen eines anderen angewiesen sein."]
+    },
+    {
+      "symbol": "Zweig",
+      "beschreibung": [
+        "Teil des (Lebens-)Baumes; Zeichen der Stärke, andernfalls, isoliert, der Schwäche.",
+        "einen grünen sehen: verspricht Erfüllung einer Hoffnung.",
+        "einen vertrockneten sehen: man sollte sich in einer Sache nicht allzu großen Hoffnungen hingeben."
+      ]
+    },
+    {
+      "symbol": "Zweikampf",
+      "beschreibung": ["sehen oder ausfechten: bringt Meinungsverschiedenheiten."]
+    },
+    {
+      "symbol": "Zwerg",
+      "beschreibung": [
+        "Gegenstück zum Riesen; kleine Regungen arbeiten sich durch, oft aber auch Würmer, Insekten und Ungeziefer.",
+        "sehen: man wird jemanden kennenlernen, dem gegenüber man sich sehr unbedeutend vorkommt."
+      ]
+    },
+
+    {
+      "symbol": "A",
+      "beschreibung": ["als Buchstabe gedruckt, geschrieben, gemalt oder plastisch gesehen: guter Anfang in allen Unternehmungen."],
+      "buchstabe": "A",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Abwasser (von Küche oder Badezimmer)",
+      "beschreibung": [
+        "schmutzig und fettig: schlechte Bedeutung; Träume von trübem Wasser erfahren keine gute Auslegung.",
+        "sauber und rein: bessere Bedeutung."
+      ],
+      "buchstabe": "A",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Achse (vom Wagen)",
+      "beschreibung": [
+        "knarrend: stagnierende Geschäfte.",
+        "ruhig laufend: guter Fortgang einer bisher stark gehemmten Angelegenheit."
+      ],
+      "buchstabe": "A",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Armenvater",
+      "beschreibung": ["Erfüllung der Wünsche."],
+      "buchstabe": "A",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Bajazzo",
+      "beschreibung": [
+        "sehen: man kommt in eine kuriose Situation.",
+        "die Rolle eines Bajazzos spielen: man erlebt Leid, Enttäuschung und Kummer.",
+        "das Lied aus «Bajazzo» singen hören: gute Aspirationen verheißen einen kommerziellen Erfolg."
+      ],
+      "buchstabe": "B",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Eingeschlossen sein",
+      "beschreibung": ["die Einsamkeit ist die kokette Spielmöglichkeit, um schnell in eine Gesellschaft zu kommen."],
+      "buchstabe": "E",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Erfindung",
+      "beschreibung": [
+        "meist Zeichen von Unzufriedenheit mit den gegebenen Umständen; man sollte auf jeden Fall realer denken lernen.",
+        "machen: man bekommt eine wichtige Mitteilung, die einen veranlassen wird, etwas in seinem bisherigen Leben zu ändern.",
+        "keinen Erfolg mit einer haben: man hat zu idealistische Ideen, die sich nicht in die Praxis umsetzen lassen.",
+        "in der Kriegstechnik von einer großen träumen: kündet beunruhigende Ereignisse in der Politik an."
+      ],
+      "buchstabe": "E",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Fata morgana",
+      "beschreibung": ["sehen: weist auf unerreichbare Dinge hin."],
+      "buchstabe": "F",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Ferne",
+      "beschreibung": ["weit in sie schauen: bedeutet glückliches Werden."],
+      "buchstabe": "F",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Filmschauspieler",
+      "beschreibung": [
+        "sehen: hoffnungslose Sehnsucht nach etwas Unerreichbarem läßt einen das Glück in der Nähe nicht bemerken.",
+        "selbst sein: Verkehr in einem Kreis, in dem man sich nicht wohlfühlt."
+      ],
+      "buchstabe": "F",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Finden",
+      "beschreibung": [
+        "man richte sich in seinen Erwartungen anders ein.",
+        "etwas: bedeutet falsche Hoffnungen.",
+        "Sachen: bedeutet viel Geld."
+      ],
+      "buchstabe": "F",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Freude",
+      "beschreibung": ["Ausdruck innerer Ausgeglichenheit; man sollte aber prüfen, ob sie echt oder künstlich ist."],
+      "buchstabe": "F",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Graf/Gräfin",
+      "beschreibung": [
+        "sehen: man läuft Gefahr, über seine Verhältnisse zu leben.",
+        "selbst sein: man stellt zu hohe Ansprüche.",
+        "einen oder eine heiraten: man wird mit einem Menschen aus dem Volk in Verbindung kommen."
+      ],
+      "buchstabe": "G",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Guillotine",
+      "beschreibung": [
+        "sehen: man wird ein vernichtendes Urteil zu hören bekommen, aber es wird sich doch noch alles zum Besten wenden.",
+        "sich unter einer liegen sehen: man erwartet eine Entscheidung, ist aber nicht sicher, ob sie günstig oder ungünstig sein wird.",
+        "einer Exekution beiwohnen: man wird Zeuge eines Unfalles werden."
+      ],
+      "buchstabe": "G",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Kampf",
+      "beschreibung": [
+        "man wehrt sich zu wenig gegen Anfeindungen.",
+        "sehen oder erleben: kündet Feindseligkeiten, Haß und Neid an.",
+        "auf einem Schlachtfeld kämpfen: man wird sich aus einer allgemeinen Katastrophe retten.",
+        "einen Kampfplatz sehen: deutet auf Vorbereitungen für eine anstrengende Arbeit hin.",
+        "einem Kampfspiel zuschauen: deutet auf Schadenfreude hin."
+      ],
+      "buchstabe": "K",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Kaminfeger",
+      "beschreibung": [
+        "Symbol für Glück.",
+        "einem begegnen: Glück, besonders in der Liebe.",
+        "mit einem zusammenstoßen und sich mit Ruß beschmutzen: ein heimliches Liebesabenteuer wird herauskommen."
+      ],
+      "buchstabe": "K",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Leute",
+      "beschreibung": [
+        "auf sich zukommen sehen: bedeutet üble Nachrede.",
+        "in schwarzer Kleidung sehen: man wird einen Unfall erleben."
+      ],
+      "buchstabe": "L",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Liebe",
+      "beschreibung": ["man ist einsam, und Seele und Körper leiden darunter, keinen Partner zu haben; man sehnt sich nach Liebe."],
+      "buchstabe": "L",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Liebesgetändel",
+      "beschreibung": [
+        "beobachten: bedeutet Überwindung einer großen Sorge.",
+        "selbst dabei mitwirken: weist auf Glück hin."
+      ],
+      "buchstabe": "L",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Maniküre",
+      "beschreibung": [
+        "bei anderen sehen: man soll sich nicht düpieren lassen, denn der Schein trügt.",
+        "bei sich selbst oder bei sich machen lassen: bedeutet im Fall eines Frauentraums Erfolg durch glänzendes Aussehen; im Fall eines Männertraums: man wird einen Scheinerfolg erzielen oder ist geneigt, einen nicht vorhandenen Erfolg vorzuspiegeln.",
+        "selbst bei jemand anderem vornehmen: man legt jemanden hinein oder unternimmt einen Versuch dazu."
+      ],
+      "buchstabe": "M",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Maulbeeren",
+      "beschreibung": ["man wird Überfluß und Reichtum besitzen."],
+      "buchstabe": "M",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Mickymaus",
+      "beschreibung": ["sehen: man wird sich einem kindlichen und fröhlichen Vergnügen hingeben."],
+      "buchstabe": "M",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Mikrophon",
+      "beschreibung": [
+        "sehen: in einer bisher geheim oder für sich behaltenen Sache soll man ruhig mit der Sprache herausrücken.",
+        "in eines hineinsprechen: man wird Gelegenheit haben, sich etwas vom Herzen zu reden."
+      ],
+      "buchstabe": "M",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Nudeln",
+      "beschreibung": [
+        "kann ein Mangeltraum sein oder aber auch sexuelle Bedeutung haben.",
+        "sehen: man wird durch jemanden oder durch etwas gelangweilt werden.",
+        "kaufen oder zubereiten: bringt einen langweiligen Besuch ins Haus.",
+        "essen: man muß selbst einen langweiligen Besuch machen."
+      ],
+      "buchstabe": "N",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Paß (Bergübergang)",
+      "beschreibung": [
+        "einen sehen: verkündet die Überwindung einer Schwierigkeit, die einem sehr hinderlich ist.",
+        "überschreiten: man wird die Kehrseite einer Sache oder eines Menschen kennenlernen."
+      ],
+      "buchstabe": "P",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Pflaster (Wund-)",
+      "beschreibung": [
+        "sehen: verkündet Unfrieden oder eine Beleidigung.",
+        "eines jemandem auflegen: man empfindet Reue darüber, daß man einem anderen wehgetan hat.",
+        "aufgelegt bekommen oder sich selbst auflegen: man wird eine schwere Kränkung erleiden.",
+        "über einem Auge sehen: bedeutet Verzeihung.",
+        "über einen Mund geklebt sehen: man sollte etwas schweigsamer sein."
+      ],
+      "buchstabe": "P",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Pflügen",
+      "beschreibung": [
+        "sehen: man wird vor eine erfolgversprechende Aufgabe gestellt, bei der es einem überlassen bleibt, ob man sie wahrnehmen will oder nicht.",
+        "selbst pflügen: verheißt einen schönen Erfolg, der allerdings durch Schweiß verdient sein will."
+      ],
+      "buchstabe": "P",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Salben",
+      "beschreibung": ["mit Öl: bedeutet Genesung."],
+      "buchstabe": "S",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Scharfrichter",
+      "beschreibung": ["sehen: eine kritische oder unangenehme Situation wird sich im letzten Augenblick zum Guten wenden."],
+      "buchstabe": "S",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Scheiterhaufen",
+      "beschreibung": [
+        "Vorsicht vor Überheblichkeit! Man gibt nichts auf die Meinung anderer und beachtet nicht, daß die Schwierigkeiten immer größer werden.",
+        "errichten sehen: Mahnung, in einer wichtigen Sache seine Gedanken bei sich zu behalten, da sonst Schaden oder Nachteile entstehen.",
+        "selbst errichten oder etwas darauf verbrennen: man wird seinen bisherigen Grundsätzen oder Anschauungen untreu und muß daraus die Konsequenzen ziehen.",
+        "brennen sehen: man wird wegen seiner freimütigen Äußerungen unbeliebt oder angefeindet werden oder unter seiner Überzeugung leiden müssen."
+      ],
+      "buchstabe": "S",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Schlucht",
+      "beschreibung": [
+        "sehen: warnt vor einer Unvorsichtigkeit, die eine bedrängte Lage hervorrufen kann.",
+        "andere darin sehen: einem bedrängten Freund sollte man zur Hilfe kommen.",
+        "sich in einer aufhalten: man befindet sich auf einem gefährlichen Weg.",
+        "in eine stürzen: in einer schwierigen Angelegenheit oder Lage muß man die Hilfe anderer in Anspruch nehmen."
+      ],
+      "buchstabe": "S",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Trinken",
+      "beschreibung": [
+        "beruhigender Wunschtraum; mitunter auch Vorzeichen von chronischem Fieber.",
+        "aus einem Glas oder Pokal: bedeutet Genesung oder Wohlstand.",
+        "aus einem Topf: bringt Armut."
+      ],
+      "buchstabe": "T",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Verlieren",
+      "beschreibung": ["etwas: man wird etwas finden oder entdecken."],
+      "buchstabe": "V",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Wechsel",
+      "beschreibung": [
+        "in Handel und Geschäften: bedeutet guten Geschäftsgang.",
+        "nicht einlösen können: die Geschäfte erleiden einen Rückgang."
+      ],
+      "buchstabe": "W",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Weg",
+      "beschreibung": [
+        "man sieht sich im Leben weiterschreiten und hofft auf einen geraden Weg.",
+        "einen geraden vor sich sehen: in nächster Zeit wird alles nach Wunsch gehen.",
+        "einen gewundenen sehen: man wird nur auf Umwegen zu einem gewissen Ziel gelangen.",
+        "Wegweiser: man befindet sich auf einem falschen Weg."
+      ],
+      "buchstabe": "W",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Wicken",
+      "beschreibung": ["sehen: erhoffter und eingetretener Beziehungen zu einem Menschen wird man bald überdrüssig sein; man vermag ihn aber nicht so ohne weiteres abzuschütteln."],
+      "buchstabe": "W",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Wildschwein",
+      "beschreibung": ["sehen: mühevoll Geschaffenes oder Aufgebautes wird von jemandem rücksichtslos zerstört werden."],
+      "buchstabe": "W",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Wolf",
+      "beschreibung": [
+        "mit den inneren Trieben ist ein schwerer Kampf im Gange.",
+        "einen sehen: einen Bekannten soll man sich nicht zum Feinde machen, da er ein sehr unangenehmer Widersacher sein würde.",
+        "von einem angefallen werden: man bekommt von einem Bekannten in einer Sache Schwierigkeiten bereitet."
+      ],
+      "buchstabe": "W",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Worte",
+      "beschreibung": [
+        "echter Warntraum, je nach den Worten, an die man sich erinnert; bei unklaren Worten nur allgemein zu werten.",
+        "erblicken: es kommt dabei sehr auf den Sinn der Worte an, um die richtige Bedeutung zu erkennen."
+      ],
+      "buchstabe": "W",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "X",
+      "beschreibung": ["als Buchstabe sehen: man wird beschwindelt werden."],
+      "buchstabe": "X",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Zeppelin",
+      "beschreibung": [
+        "einen sehen: verheißt einen glänzenden Aufstieg.",
+        "mit einem fliegen: kündet gutes Vorwärtskommen an.",
+        "einen abstürzen sehen: die Existenz wird gefährdet sein."
+      ],
+      "buchstabe": "Z",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Zeuge",
+      "beschreibung": ["als solcher vor Gericht sein: egal, wie man es anstellt, mit einem von zwei Menschen wird man es verderben."],
+      "buchstabe": "Z",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Zeugnis",
+      "beschreibung": ["erhalten bedeutet, wenn es gut ist: eine peinliche Angelegenheit wird zu eigenen Ungunsten erledigt; ist es schlecht: die Erledigung einer peinlichen Angelegenheit wird günstig verlaufen."],
+      "buchstabe": "Z",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Ziehen",
+      "beschreibung": ["eines Wagens oder Karrens: bringt mühevolle Arbeit, die schlecht belohnt wird."],
+      "buchstabe": "Z",
+      "quelle": "Scan A–Z: manuell geprüft"
+    },
+    {
+      "symbol": "Zunge",
+      "beschreibung": [
+        "Sexualsymbol und Sexualorgan (in direktem und übertragenem Sinne); in der Bedeutung besteht also kein Zweifel.",
+        "sehen: man sollte seine Worte sehr unter Kontrolle halten.",
+        "sich diese verbrennen: durch allzu große Beredsamkeit hat man Befremden erregt oder wird solches erregen."
+      ],
+      "buchstabe": "Z",
+      "quelle": "Scan A–Z: manuell geprüft"
+    }
+  ]
+}
